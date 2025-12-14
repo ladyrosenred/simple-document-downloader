@@ -1,0 +1,309 @@
+# Simple Document Downloader - Hungarian Translation
+# Copyright (C) 2025
+# This file is distributed under the same license as the Simple Document Downloader plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Simple Document Downloader 2.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-01 12:00+0000\n"
+"PO-Revision-Date: 2025-01-01 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Hungarian\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Plugin Description
+msgid "Simple document and image manager WordPress plugin. Supports: PDF, DOC, DOCX, images (JPG, PNG, GIF, WebP). Files stored outside WordPress folder."
+msgstr "Egyszerű dokumentum- és képkezelő WordPress bővítmény. Támogatja: PDF, DOC, DOCX, képek (JPG, PNG, GIF, WebP). Fájlok tárolása WordPress mappán kívül."
+
+# Admin Menu
+msgid "Document Management"
+msgstr "Dokumentumok kezelése"
+
+# Error Messages
+msgid "File not found or not readable."
+msgstr "A fájl nem található vagy nem olvasható."
+
+msgid "File type not allowed."
+msgstr "Nem engedélyezett fájltípus."
+
+msgid "You do not have permission to delete."
+msgstr "Nincs jogosultságod a törléshez."
+
+msgid "Security check failed."
+msgstr "Biztonsági ellenőrzés sikertelen."
+
+msgid "You do not have permission for this operation."
+msgstr "Nincs jogosultságod a művelethez."
+
+msgid "No file selected for upload."
+msgstr "Nem választottál feltöltendő fájlt."
+
+msgid "Upload error occurred (code: %s)."
+msgstr "Feltöltési hiba történt (kód: %s)."
+
+msgid "File too large. Maximum %s MB allowed."
+msgstr "A fájl túl nagy. Maximum %s MB engedélyezett."
+
+msgid "File type not allowed. Allowed: %s"
+msgstr "Nem engedélyezett fájltípus. Engedélyezett: %s"
+
+msgid "Selected target file does not exist."
+msgstr "A kiválasztott célfájl nem létezik."
+
+msgid "A file with this name already exists. Use the 'Replace File' function."
+msgstr "Már létezik ilyen nevű fájl. Használd a \"Fájl cseréje\" funkciót."
+
+msgid "Upload error: %s"
+msgstr "Feltöltési hiba: %s"
+
+msgid "Failed to perform file operation."
+msgstr "Nem sikerült a fájlműveletet végrehajtani."
+
+msgid "File not found."
+msgstr "A fájl nem található."
+
+msgid "Failed to delete file."
+msgstr "Nem sikerült törölni a fájlt."
+
+msgid "You do not have permission to view."
+msgstr "Nincs jogosultságod a megtekintéshez."
+
+# Success Messages
+msgid "File successfully deleted: %s"
+msgstr "Fájl sikeresen törölve: %s"
+
+msgid "Successful replacement: %s"
+msgstr "Sikeres csere: %s"
+
+msgid "Successful upload: %s"
+msgstr "Sikeres feltöltés: %s"
+
+# Page Header
+msgid "Document and image management outside WordPress folder"
+msgstr "Dokumentum- és képkezelés WordPress mappán kívül"
+
+# Info Card
+msgid "Important Information"
+msgstr "Fontos információk"
+
+msgid "Supported: PDF, DOC, DOCX"
+msgstr "Támogatott: PDF, DOC, DOCX"
+
+msgid "Images: JPG, PNG, GIF, WebP"
+msgstr "Képek: JPG, PNG, GIF, WebP"
+
+msgid "Maximum file size: %s MB"
+msgstr "Maximális fájlméret: %s MB"
+
+msgid "Files stored outside WordPress installation"
+msgstr "A fájlok a WordPress telepítésen kívül tárolódnak"
+
+msgid "Folder:"
+msgstr "Mappa:"
+
+# Stats Cards
+msgid "Total Files"
+msgstr "Összes fájl"
+
+msgid "Storage"
+msgstr "Tárterület"
+
+msgid "Max Size"
+msgstr "Max méret"
+
+# Tabs
+msgid "Upload New File"
+msgstr "Új fájl feltöltése"
+
+msgid "Replace File"
+msgstr "Fájl cseréje"
+
+msgid "Files List"
+msgstr "Fájlok listája"
+
+msgid "Shortcodes"
+msgstr "Shortcode-ok"
+
+# Upload Tab
+msgid "Select File"
+msgstr "Fájl kiválasztása"
+
+msgid "Supported: PDF, DOC, DOCX, JPG, PNG, GIF, WebP (max %s MB)."
+msgstr "Támogatott: PDF, DOC, DOCX, JPG, PNG, GIF, WebP (max %s MB)."
+
+msgid "Upload"
+msgstr "Feltöltés"
+
+# Replace Tab
+msgid "Replace Existing File"
+msgstr "Meglévő fájl cseréje"
+
+msgid "No files currently in folder. First upload a document using the 'Upload New File' tab."
+msgstr "Jelenleg nincs fájl a mappában. Először tölts fel egy dokumentumot az \"Új fájl feltöltése\" fülön."
+
+msgid "Target file (to replace)"
+msgstr "Célfájl (amit le szeretnél cserélni)"
+
+msgid "Original file will be saved as .bak."
+msgstr "Az eredeti fájl .bak néven mentésre kerül."
+
+msgid "Upload New File"
+msgstr "Új fájl feltöltése"
+
+msgid "Uploaded file will be saved with the selected filename (max %s MB)."
+msgstr "A feltöltött fájl a kiválasztott fájlnévvel kerül mentésre (max %s MB)."
+
+msgid "Execute Replacement"
+msgstr "Csere végrehajtása"
+
+# List Tab
+msgid "Uploaded documents and images"
+msgstr "Feltöltött dokumentumok és képek"
+
+msgid "No files currently in folder."
+msgstr "Jelenleg nincs fájl a mappában."
+
+msgid "Upload First File"
+msgstr "Első fájl feltöltése"
+
+msgid "Filename"
+msgstr "Fájlnév"
+
+msgid "Size"
+msgstr "Méret"
+
+msgid "Modified"
+msgstr "Módosítva"
+
+msgid "Actions"
+msgstr "Műveletek"
+
+msgid "View"
+msgstr "Megtekintés"
+
+msgid "Replace"
+msgstr "Csere"
+
+msgid "Delete"
+msgstr "Törlés"
+
+msgid "Are you sure you want to delete this file: %s?"
+msgstr "Biztosan törölni szeretnéd ezt a fájlt: %s?"
+
+# Shortcode Generator Tab
+msgid "Shortcode Generator"
+msgstr "Shortcode generátor"
+
+msgid "No files currently in folder. First upload documents."
+msgstr "Jelenleg nincs fájl a mappában. Először tölts fel dokumentumokat."
+
+msgid "Display Single File"
+msgstr "Egyedi fájl megjelenítése"
+
+msgid "Select file:"
+msgstr "Válassz fájlt:"
+
+msgid "-- Select --"
+msgstr "-- Válassz --"
+
+msgid "Style:"
+msgstr "Stílus:"
+
+msgid "Default (card)"
+msgstr "Default (kártya)"
+
+msgid "Inline (in text)"
+msgstr "Inline (szövegbe)"
+
+msgid "Button"
+msgstr "Button (gomb)"
+
+msgid "Generated shortcode:"
+msgstr "Generált shortcode:"
+
+msgid "Copy"
+msgstr "Másolás"
+
+msgid "Display Multiple Files"
+msgstr "Több fájl megjelenítése"
+
+msgid "Select files:"
+msgstr "Válassz fájlokat:"
+
+msgid "Default (cards)"
+msgstr "Default (kártyák)"
+
+msgid "Compact (compact list)"
+msgstr "Compact (tömör lista)"
+
+msgid "Grid (card gallery)"
+msgstr "Grid (kártya galéria)"
+
+msgid "Limit (0 = all):"
+msgstr "Limit (0 = mind):"
+
+msgid "Display All Files"
+msgstr "Összes fájl megjelenítése"
+
+msgid "Filter by type:"
+msgstr "Szűrés típus szerint:"
+
+msgid "All"
+msgstr "Mind (all)"
+
+msgid "PDF Only"
+msgstr "Csak PDF"
+
+msgid "DOC Only"
+msgstr "Csak DOC"
+
+msgid "DOCX Only"
+msgstr "Csak DOCX"
+
+msgid "Images Only"
+msgstr "Csak képek"
+
+msgid "Usage:"
+msgstr "Használat:"
+
+msgid "1. Select file(s) and configure display"
+msgstr "1. Válaszd ki a fájl(oka)t és állítsd be a megjelenítést"
+
+msgid "2. Copy the generated shortcode"
+msgstr "2. Másold ki a generált shortcode-ot"
+
+msgid "3. Paste into any WordPress page or post"
+msgstr "3. Illeszd be bármely WordPress oldalba vagy bejegyzésbe"
+
+msgid "Copied!"
+msgstr "Másolva!"
+
+# Footer
+msgid "File Management • Outside WordPress folder • v2.1 • Delete • Shortcode generator"
+msgstr "Fájlkezelés • WordPress mappán kívül • v2.1 • Törlés • Shortcode generátor"
+
+# Shortcodes - Frontend
+msgid "No documents available."
+msgstr "Nincsenek dokumentumok."
+
+msgid "replace in admin"
+msgstr "csere az adminban"
+
+msgid "Error: No filename specified. Usage: [display_document file=\"example.pdf\"]"
+msgstr "Hiba: Nincs megadva fájlnév. Használat: [display_document file=\"pelda.pdf\"]"
+
+msgid "Error: File type not supported."
+msgstr "Hiba: Nem támogatott fájltípus."
+
+msgid "Error: File not found."
+msgstr "Hiba: A fájl nem található."
+
+msgid "Download"
+msgstr "Letöltés"
+
+msgid "No documents to display."
+msgstr "Nincsenek megjeleníthető dokumentumok."
